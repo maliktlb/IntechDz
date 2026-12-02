@@ -23,12 +23,7 @@ Le site s’adresse notamment aux personnes et aux professionnels
 qui souhaitent découvrir les produits de l’entreprise ou obtenir
 des renseignements avant une demande de devis.
 
-## 4. Liens du projet
-
-- Dépôt GitHub : [coller ici le lien du dépôt GitHub]
-- Site déployé sur Wasmer : [coller ici le lien public Wasmer]
-
-## 5. Contenu de l’interface
+## 4. Contenu de l’interface
 
 L’interface présente les rubriques et les accès suivants :
 
@@ -44,7 +39,7 @@ La présence d’une rubrique ou d’un bouton dans l’interface ne signifie pa
 que sa fonctionnalité est entièrement développée. Les parcours et les
 formulaires doivent être vérifiés sur la version déployée.
 
-## 6. Outils et technologies utilisés
+## 5. Outils et technologies utilisés
 
 - SITE123 : création initiale du site et de son interface.
 - HTML : fichier de page récupéré pour la publication.
@@ -56,7 +51,7 @@ formulaires doivent être vérifiés sur la version déployée.
 La version actuelle utilise également des ressources externes issues
 du site créé avec SITE123, notamment pour son affichage.
 
-## 7. Méthode de réalisation
+## 6. Méthode de réalisation
 
 1. Préparation du contenu et de la structure du site.
 2. Création de l’interface avec SITE123.
@@ -68,7 +63,7 @@ du site créé avec SITE123, notamment pour son affichage.
 8. Déploiement avec le préréglage staticfile.
 9. Vérification et amélioration progressive du résultat.
 
-## 8. Structure du dépôt
+## 7. Structure du dépôt
 
 /
 ├── index.html   : page HTML publiée
@@ -77,7 +72,7 @@ du site créé avec SITE123, notamment pour son affichage.
 Cette structure décrit les fichiers de base du projet.
 Elle sera mise à jour si d’autres fichiers sont ajoutés.
 
-## 9. Consulter le projet
+## 8. Consulter le projet
 
 Pour consulter la version déployée, ouvrir le lien Wasmer indiqué
 dans la section « Liens du projet ».
@@ -85,7 +80,7 @@ dans la section « Liens du projet ».
 Le dépôt GitHub permet de consulter les fichiers utilisés pour
 cette publication.
 
-## 10. État actuel du projet
+## 9. État actuel du projet
 
 ### Réalisé
 
@@ -104,7 +99,7 @@ cette publication.
 - Fonctionnement réel des demandes de devis.
 - Comportement de l’espace client.
 
-## 11. Limites actuelles
+## 10. Limites actuelles
 
 Cette version est une première publication du HTML récupéré depuis SITE123.
 Elle ne constitue pas un export complet et autonome du site d’origine.
@@ -116,7 +111,7 @@ un développement complémentaire.
 Le déploiement sur Wasmer confirme la publication de la page,
 mais ne garantit pas à lui seul le fonctionnement de tous les parcours.
 
-## 12. Améliorations envisagées
+## 11. Améliorations envisagées
 
 Les fonctionnalités suivantes sont des pistes d’évolution
 et ne sont pas présentées comme déjà réalisées :
@@ -130,7 +125,7 @@ et ne sont pas présentées comme déjà réalisées :
 - Réduction de la dépendance aux ressources externes.
 - Développement d’un espace client fonctionnel.
 
-## 13. Validation des informations
+## 12. Validation des informations
 
 Les informations techniques, les références de câbles, les images
 et les éventuelles certifications doivent être validées par l’entreprise
@@ -139,15 +134,14 @@ avant une utilisation commerciale.
 Pour les références utilisées à titre d’exemple :
 « Catalogue de démonstration — références à confirmer ».
 
-## 14. Auteur et cadre pédagogique
+## 13. Auteur et cadre pédagogique
 
-- Auteur : [ton prénom et ton nom]
-- Formation / groupe : [ta formation et ton groupe]
-- Module : [nom du module]
-- Enseignant : [nom de l’enseignant]
-- Année universitaire : [année universitaire]
+- Auteur : Taleb Malik et azouz jibril
+-  groupe : section A
+- Module : logiciel libre
+- Année universitaire : L1
 
-## 15. Bilan
+## 14. Bilan
 
 Ce projet m’a permis de découvrir les étapes qui séparent la création
 d’une interface de sa publication en ligne.
